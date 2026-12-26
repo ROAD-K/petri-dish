@@ -1,0 +1,49 @@
+{
+  "wall_seconds": 137.0,
+  "best_train_r2": 0.9816762268961122,
+  "best_table": [
+    [
+      4.4,
+      79.894
+    ],
+    [
+      10.5,
+      20.671
+    ],
+    [
+      25.8,
+      -43.104
+    ],
+    [
+      999,
+      40
+    ]
+  ],
+  "best_function_code": "def priority(item, bins, capacity):\n    out = []\n    for b in bins:\n        r = b - item\n        if r <= 4.4:\n            out.append(79.894)\n        elif r <= 10.5:\n            out.append(20.671)\n        elif r <= 25.8:\n            out.append(-43.104)\n        elif r <= 999:\n            out.append(40)\n        else:\n            out.append(-999999)\n    return out\n",
+  "blind_test": {
+    "A_Weibull_N2000": {
+      "bf_bins": 50350,
+      "evolved_ratio": 0.98103,
+      "evolved_saved_bins": 955,
+      "abWF_ratio": 0.97019
+    },
+    "B_Weibull_N5000": {
+      "bf_bins": 41839,
+      "evolved_ratio": 0.98114,
+      "evolved_saved_bins": 789,
+      "abWF_ratio": 0.9674
+    },
+    "C_OOD_Weibull_scale30": {
+      "bf_bins": 33006,
+      "evolved_ratio": 0.99845,
+      "evolved_saved_bins": 51,
+      "abWF_ratio": 0.98479
+    },
+    "D_OOD_Uniform_20_100": {
+      "bf_bins": 57709,
+      "evolved_ratio": 1.00104,
+      "evolved_saved_bins": -60,
+      "abWF_ratio": 1.00629
+    }
+  }
+}

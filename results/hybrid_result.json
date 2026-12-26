@@ -1,0 +1,75 @@
+{
+  "wall_seconds": 101.6,
+  "formula": "29.64*empty - 5*mono - 10*rough + 55*merge + 28*corner_e + 2*max_e",
+  "train_score": 8826.0,
+  "test_mean": 7479.2,
+  "test_median": 6504,
+  "test_max": 14008,
+  "test_min": 3228,
+  "max_tile": 1024,
+  "games_ge_1024": 6,
+  "scores": [
+    6632,
+    3804,
+    4968,
+    12112,
+    6504,
+    5836,
+    5436,
+    11616,
+    3228,
+    12320,
+    6792,
+    3736,
+    7392,
+    14008,
+    3476,
+    12640,
+    11296,
+    6148,
+    5476,
+    6164
+  ],
+  "history": [
+    {
+      "gen": 0,
+      "best_train": 4034.0
+    },
+    {
+      "gen": 1,
+      "best_train": 4043.6
+    },
+    {
+      "gen": 2,
+      "best_train": 5036.4
+    },
+    {
+      "gen": 3,
+      "best_train": 5036.4
+    },
+    {
+      "gen": 4,
+      "best_train": 5378.0
+    },
+    {
+      "gen": 5,
+      "best_train": 7003.6
+    },
+    {
+      "gen": 6,
+      "best_train": 7003.6
+    },
+    {
+      "gen": 7,
+      "best_train": 7278.4
+    },
+    {
+      "gen": 8,
+      "best_train": 8202.0
+    },
+    {
+      "gen": 9,
+      "best_train": 8826.0
+    }
+  ]
+}

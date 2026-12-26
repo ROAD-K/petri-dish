@@ -1,0 +1,192 @@
+{
+  "wall_seconds": 229.0,
+  "setup": "两组共享初始种群、pop_size=8、elite=3、10个训练种子；仅变异算子不同",
+  "human_baseline": {
+    "formula": "40*empty + 8*mono - 15*rough + 20*merge + 10*corner_e + 2*max_e",
+    "train_score": 4034.0,
+    "test_mean": 3694.0,
+    "test_median": 3136,
+    "test_max": 7160,
+    "test_min": 1788,
+    "max_tile": 512,
+    "games_ge_1024": 0,
+    "scores": [
+      2352,
+      6332,
+      2760,
+      2624,
+      3136,
+      5232,
+      3288,
+      6208,
+      7160,
+      1788,
+      2708,
+      3044,
+      3084,
+      2424,
+      6364,
+      3436,
+      2936,
+      3328,
+      3172,
+      2504
+    ]
+  },
+  "llm_only_evolved": {
+    "formula": "40*empty - 12*mono - 20*rough + 25*merge + 15*corner_e - 2*max_e",
+    "train_score": 4771.2,
+    "test_mean": 4089.0,
+    "test_median": 3308,
+    "test_max": 7364,
+    "test_min": 1264,
+    "max_tile": 512,
+    "games_ge_1024": 0,
+    "scores": [
+      3308,
+      6044,
+      6760,
+      7084,
+      5264,
+      1424,
+      7364,
+      3128,
+      5348,
+      1264,
+      3864,
+      3152,
+      1848,
+      5768,
+      2456,
+      6420,
+      3216,
+      3136,
+      2348,
+      2584
+    ]
+  },
+  "ga_only_evolved": {
+    "formula": "40*empty + 5.64*mono - 15*rough + 27.15*merge + 10.61*corner_e + 2*max_e",
+    "train_score": 4904.4,
+    "test_mean": 4163.8,
+    "test_median": 4364,
+    "test_max": 6900,
+    "test_min": 1472,
+    "max_tile": 512,
+    "games_ge_1024": 0,
+    "scores": [
+      6720,
+      3240,
+      4364,
+      4692,
+      5316,
+      3004,
+      3024,
+      5620,
+      4576,
+      3328,
+      1472,
+      5452,
+      6900,
+      1740,
+      5548,
+      5768,
+      3024,
+      3648,
+      3124,
+      2716
+    ]
+  },
+  "history": [
+    {
+      "gen": 0,
+      "llm_best_train": 4034.0,
+      "ga_best_train": 4034.0,
+      "llm_pop_unique": 8,
+      "ga_pop_unique": 8,
+      "llm_valid_total": 0,
+      "llm_novel_count": 0
+    },
+    {
+      "gen": 1,
+      "llm_best_train": 4034.0,
+      "ga_best_train": 4348.8,
+      "llm_pop_unique": 3,
+      "ga_pop_unique": 8,
+      "llm_valid_total": 0,
+      "llm_novel_count": 0
+    },
+    {
+      "gen": 2,
+      "llm_best_train": 4034.0,
+      "ga_best_train": 4495.6,
+      "llm_pop_unique": 3,
+      "ga_pop_unique": 8,
+      "llm_valid_total": 12,
+      "llm_novel_count": 12
+    },
+    {
+      "gen": 3,
+      "llm_best_train": 4034.0,
+      "ga_best_train": 4495.6,
+      "llm_pop_unique": 8,
+      "ga_pop_unique": 8,
+      "llm_valid_total": 12,
+      "llm_novel_count": 12
+    },
+    {
+      "gen": 4,
+      "llm_best_train": 4034.0,
+      "ga_best_train": 4495.6,
+      "llm_pop_unique": 8,
+      "ga_pop_unique": 8,
+      "llm_valid_total": 11,
+      "llm_novel_count": 10
+    },
+    {
+      "gen": 5,
+      "llm_best_train": 4034.0,
+      "ga_best_train": 4495.6,
+      "llm_pop_unique": 8,
+      "ga_pop_unique": 8,
+      "llm_valid_total": 8,
+      "llm_novel_count": 6
+    },
+    {
+      "gen": 6,
+      "llm_best_train": 4034.0,
+      "ga_best_train": 4536.8,
+      "llm_pop_unique": 8,
+      "ga_pop_unique": 8,
+      "llm_valid_total": 10,
+      "llm_novel_count": 10
+    },
+    {
+      "gen": 7,
+      "llm_best_train": 4090.8,
+      "ga_best_train": 4536.8,
+      "llm_pop_unique": 8,
+      "ga_pop_unique": 8,
+      "llm_valid_total": 11,
+      "llm_novel_count": 8
+    },
+    {
+      "gen": 8,
+      "llm_best_train": 4771.2,
+      "ga_best_train": 4904.4,
+      "llm_pop_unique": 8,
+      "ga_pop_unique": 8,
+      "llm_valid_total": 10,
+      "llm_novel_count": 9
+    },
+    {
+      "gen": 9,
+      "llm_best_train": 4771.2,
+      "ga_best_train": 4904.4,
+      "llm_pop_unique": 8,
+      "ga_pop_unique": 8,
+      "llm_valid_total": 16,
+      "llm_novel_count": 16
+    }
+  ]
+}

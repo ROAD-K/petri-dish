@@ -1,0 +1,178 @@
+[
+  {
+    "gen": "init",
+    "raw": "40*empty + 8*mono - 15*rough - 20*merge + 10*corner_e - 2*max_e\n40*empty + 8*mono - 15*rough - 10*merge + 20*corner_e - 2*max_e\n40*empty + 8*mono + 15*rough - 20*merge + 10*corner_e + 2*max_e\n40*empty + 8*mono + 15*rough - 10*merge + 20*corner_e + 2*max_e\n40*empty + 8*mono + 20*rough - 20*merge + 10*corner_e - 2*max_e\n40*empty + 8*mono + 20*rough - 10*merge + 20*corner_e - 2*max_e\n40*empty + 8*mono - 25*rough + 20*merge + 10*corner_e + 2*max_e\n40*empty + 8*mono - 25*rough + 10*merge + 20*corner_e + 2*max_e\n40*empty + 8*mono - 30*rough + 20*merge + 10*corner_e - 2*max_e\n40*empty + 8*mono - 30*rough + 10*merge + 20*corner_e - 2*max_e\n40*empty + 8*mono - 35*rough + 20*merge + 10*corner_e + 2*max_e\n40*empty + 8*mono - 35*rough + 10*merge + 20*corner_e + 2*max_e",
+    "parsed": [
+      "40*empty + 8*mono - 15*rough - 20*merge + 10*corner_e - 2*max_e",
+      "40*empty + 8*mono - 15*rough - 10*merge + 20*corner_e - 2*max_e",
+      "40*empty + 8*mono + 15*rough - 20*merge + 10*corner_e + 2*max_e",
+      "40*empty + 8*mono + 15*rough - 10*merge + 20*corner_e + 2*max_e",
+      "40*empty + 8*mono + 20*rough - 20*merge + 10*corner_e - 2*max_e",
+      "40*empty + 8*mono + 20*rough - 10*merge + 20*corner_e - 2*max_e",
+      "40*empty + 8*mono - 25*rough + 20*merge + 10*corner_e + 2*max_e",
+      "40*empty + 8*mono - 25*rough + 10*merge + 20*corner_e + 2*max_e",
+      "40*empty + 8*mono - 30*rough + 20*merge + 10*corner_e - 2*max_e",
+      "40*empty + 8*mono - 30*rough + 10*merge + 20*corner_e - 2*max_e",
+      "40*empty + 8*mono - 35*rough + 20*merge + 10*corner_e + 2*max_e",
+      "40*empty + 8*mono - 35*rough + 10*merge + 20*corner_e + 2*max_e"
+    ]
+  },
+  {
+    "gen": 0,
+    "raw": "公式: 40*empty + 8*mono - 15*rough + 20*merge + 10*corner_e - 2*max_e  |  训练对局平均分: 4034\n公式: 40*empty + 8*mono - 15*rough + 20*merge + 10*corner_e - 2*max_e  |  训练对局平均分: 4006\n公式: 40*empty + 8*mono - 25*rough + 20*merge + 10*corner_e + 2*max_e  |  训练对局平均分: 3926\n公式: 40*empty + 8*mono - 25*rough + 20*merge + 10*corner_e + 2*max_e  |  训练对局平均分: 3888\n公式: 40*empty + 8*mono - 15*rough - 20*merge + 10*corner_e - 2*max_e  |  训练对局平均分: 3764\n公式: 40*empty + 8*mono - 15*rough - 20*merge + 10*corner_e - 2*max_e  |  训练对局平均分: 3686\n公式: 40*empty + 8*mono - 20*rough + 20*merge + 10*corner_e - 2*max_e  |  训练对局平均分: 3542\n公式: 40*empty + 8*mono - 15*rough - 20*merge + 10*corner_e + 2*max_e  |  训练对局平均分: 3504\n公式: 40*empty + 8*mono - 15*rough - 20*merge + 10*corner_e + 2*max_e  |  训练对局平均分: 3446\n公式: 40*empty + 8*mono - 25*rough + 20*merge + 10*corner_e + 2*max_e  |  训练对局平均分: 3388\n公式: 40*empty + 8*mono - 15*rough - 10*merge + 20*corner_e + 2*max_e  |  训练对局平均分: 3362\n公式: 40*empty + 8*mono - 20*rough + 20*merge + 10*corner_e + 2*max_e  |  训练对局平均分: 3240",
+    "parsed_valid": [],
+    "novel_count": 0
+  },
+  {
+    "gen": 1,
+    "raw": "公式: 40*empty - 8*mono - 15*rough + 20*merge + 10*corner_e + 2*max_e  |  训练对局平均分: 4150\n公式: 40*empty + 8*mono - 25*rough + 20*merge + 10*corner_e + 2*max_e - 5*empty  |  训练对局平均分: 4102\n公式: 40*empty + 8*mono - 15*rough + 20*merge + 10*corner_e + 2*max_e - 2*max_e  |  训练对局平均分: 4134\n公式: 40*empty + 8*mono - 15*rough + 10*merge + 20*corner_e + 2*max_e - 3*corner_e  |  训练对局平均分: 3978\n公式: 40*empty + 8*mono + 15*rough - 20*merge + 10*corner_e + 2*max_e  |  训练对局平均分: 3966\n公式: 40*empty + 8*mono + 25*rough - 20*merge + 10*corner_e + 2*max_e  |  训练对局平均分: 3954\n公式: 40*empty + 8*mono + 15*rough + 20*merge + 10*corner_e + 2*max_e  |  训练对局平均分: 4112\n公式: 40*empty + 8*mono - 25*rough + 20*merge + 10*corner_e + 2*max_e  |  训练对局平均分: 4078\n公式: 40*empty + 8*mono + 15*rough - 20*merge + 10*corner_e + 2*max_e - 1*corner_e  |  训练对局平均分: 4108\n公式: 40*empty + 8*mono + 15*rough + 20*merge + 10*corner_e + 2*max_e - 1*max_e  |  训练对局平均分: 3970\n公式: 40*empty + 8*mono + 15*rough + 20*merge + 10*corner_e + 2*max_e - 1*corner_e  |  训练对局平均分: 3970\n公式: 40*empty + 8*mono + 15*rough + 20*merge + 10*corner_e + 2*max_e - 1*corner_e  |  训练对局平均分: 3970\n公式: 40*empty + 8*",
+    "parsed_valid": [],
+    "novel_count": 0
+  },
+  {
+    "gen": 2,
+    "raw": "40*empty + 8*mono - 15*rough + 15*merge + 10*corner_e - 2*max_e  \n40*empty + 8*mono - 25*rough - 5*merge + 20*corner_e + 2*max_e  \n40*empty + 8*mono - 15*rough + 15*merge + 2*max_e + 2*corner_e  \n40*empty + 8*mono - 15*rough + 5*merge - 2*corner_e + 2*max_e  \n40*empty + 8*mono - 25*rough + 15*merge + 2*max_e + 2*corner_e  \n40*empty + 8*mono - 15*rough + 10*merge - 2*max_e + 2*corner_e  \n40*empty + 8*mono - 25*rough - 15*merge - 2*max_e + 2*corner_e  \n40*empty + 8*mono - 15*rough - 5*merge + 10*corner_e + 2*max_e  \n40*empty + 8*mono - 25*rough - 5*merge + 2*max_e + 2*corner_e  \n40*empty + 8*mono - 15*rough - 10*merge - 2*max_e + 2*corner_e  \n40*empty + 8*mono - 25*rough + 5*merge + 10*corner_e - 2*max_e  \n40*empty + 8*mono - 15*rough - 15*merge - 2*max_e + 2*corner_e",
+    "parsed_valid": [
+      "40*empty + 8*mono - 15*rough + 15*merge + 10*corner_e - 2*max_e",
+      "40*empty + 8*mono - 25*rough - 5*merge + 20*corner_e + 2*max_e",
+      "40*empty + 8*mono - 15*rough + 15*merge + 2*max_e + 2*corner_e",
+      "40*empty + 8*mono - 15*rough + 5*merge - 2*corner_e + 2*max_e",
+      "40*empty + 8*mono - 25*rough + 15*merge + 2*max_e + 2*corner_e",
+      "40*empty + 8*mono - 15*rough + 10*merge - 2*max_e + 2*corner_e",
+      "40*empty + 8*mono - 25*rough - 15*merge - 2*max_e + 2*corner_e",
+      "40*empty + 8*mono - 15*rough - 5*merge + 10*corner_e + 2*max_e",
+      "40*empty + 8*mono - 25*rough - 5*merge + 2*max_e + 2*corner_e",
+      "40*empty + 8*mono - 15*rough - 10*merge - 2*max_e + 2*corner_e",
+      "40*empty + 8*mono - 25*rough + 5*merge + 10*corner_e - 2*max_e",
+      "40*empty + 8*mono - 15*rough - 15*merge - 2*max_e + 2*corner_e"
+    ],
+    "novel_count": 12
+  },
+  {
+    "gen": 3,
+    "raw": "40*empty - 25*rough + 15*merge + 2*max_e + 2*corner_e  \n40*empty - 15*rough - 2*mono + 10*corner_e + 2*max_e  \n40*empty - 20*rough + 10*merge + 2*max_e - 1*corner_e  \n40*empty + 15*mono + 10*merge + 2*max_e + 2*corner_e  \n40*empty - 20*rough + 15*merge + 2*max_e - 1*corner_e  \n40*empty - 25*rough + 15*merge + 2*max_e + 1*corner_e  \n40*empty - 20*rough + 10*merge + 1*max_e + 1*corner_e  \n40*empty + 20*mono + 2*merge + 2*max_e + 2*corner_e  \n40*empty + 10*mono + 10*merge + 2*max_e + 2*corner_e  \n40*empty + 20*mono - 15*rough + 10*corner_e + 2*max_e  \n40*empty + 15*mono + 10*merge + 2*max_e - 1*corner_e  \n40*empty + 20*mono - 25*rough + 10*corner_e + 2*max_e",
+    "parsed_valid": [
+      "40*empty - 25*rough + 15*merge + 2*max_e + 2*corner_e",
+      "40*empty - 15*rough - 2*mono + 10*corner_e + 2*max_e",
+      "40*empty - 20*rough + 10*merge + 2*max_e - 1*corner_e",
+      "40*empty + 15*mono + 10*merge + 2*max_e + 2*corner_e",
+      "40*empty - 20*rough + 15*merge + 2*max_e - 1*corner_e",
+      "40*empty - 25*rough + 15*merge + 2*max_e + 1*corner_e",
+      "40*empty - 20*rough + 10*merge + 1*max_e + 1*corner_e",
+      "40*empty + 20*mono + 2*merge + 2*max_e + 2*corner_e",
+      "40*empty + 10*mono + 10*merge + 2*max_e + 2*corner_e",
+      "40*empty + 20*mono - 15*rough + 10*corner_e + 2*max_e",
+      "40*empty + 15*mono + 10*merge + 2*max_e - 1*corner_e",
+      "40*empty + 20*mono - 25*rough + 10*corner_e + 2*max_e"
+    ],
+    "novel_count": 12
+  },
+  {
+    "gen": 4,
+    "raw": "40*empty - 2*mono + 15*rough + 20*merge + 10*corner_e - 2*max_e\n40*empty + 8*mono - 15*rough + 30*merge + 10*corner_e + 2*max_e\n40*empty - 15*rough + 10*merge + 2*max_e + 2*corner_e\n40*empty - 10*rough + 2*max_e + 2*corner_e\n40*empty - 20*rough + 10*merge + 2*max_e - 1*corner_e\n40*empty - 10*rough + 10*merge + 2*corner_e\n40*empty + 8*mono - 25*rough + 20*merge + 10*corner_e + 2*max_e\n40*empty - 20*rough + 10*merge + 2*max_e + 1*corner_e\n40*empty - 20*rough + 10*merge + 2*max_e - 2*corner_e\n40*empty + 8*mono - 15*rough + 20*merge + 2*corner_e\n40*empty - 15*rough - 10*merge - 2*max_e + 2*corner_e",
+    "parsed_valid": [
+      "40*empty - 2*mono + 15*rough + 20*merge + 10*corner_e - 2*max_e",
+      "40*empty + 8*mono - 15*rough + 30*merge + 10*corner_e + 2*max_e",
+      "40*empty - 15*rough + 10*merge + 2*max_e + 2*corner_e",
+      "40*empty - 10*rough + 2*max_e + 2*corner_e",
+      "40*empty - 20*rough + 10*merge + 2*max_e - 1*corner_e",
+      "40*empty - 10*rough + 10*merge + 2*corner_e",
+      "40*empty + 8*mono - 25*rough + 20*merge + 10*corner_e + 2*max_e",
+      "40*empty - 20*rough + 10*merge + 2*max_e + 1*corner_e",
+      "40*empty - 20*rough + 10*merge + 2*max_e - 2*corner_e",
+      "40*empty + 8*mono - 15*rough + 20*merge + 2*corner_e",
+      "40*empty - 15*rough - 10*merge - 2*max_e + 2*corner_e"
+    ],
+    "novel_count": 10
+  },
+  {
+    "gen": 5,
+    "raw": "公式: 40*empty + 8*mono - 20*rough + 25*merge + 10*corner_e + 2*max_e\n\n公式: 40*empty + 8*mono - 10*rough - 2*mono + 10*merge + 2*max_e\n\n公式: 40*empty + 8*mono - 20*rough + 20*merge + 10*corner_e - 2*max_e\n\n公式: 40*empty + 8*mono - 25*rough + 20*merge + 10*corner_e + 2*max_e\n\n公式: 40*empty + 8*mono - 15*rough + 25*merge + 10*corner_e + 2*max_e\n\n公式: 40*empty + 8*mono - 20*rough + 20*merge + 10*corner_e - 2*max_e\n\n公式: 40*empty + 8*mono - 20*rough + 10*merge + 10*corner_e + 2*max_e\n\n公式: 40*empty + 8*mono - 25*rough + 20*merge + 10*corner_e + 2*max_e\n\n公式: 40*empty + 8*mono - 25*rough + 20*merge + 10*corner_e - 2*max_e\n\n公式: 40*empty + 8*mono - 15*rough + 25*merge + 10*corner_e + 2*max_e\n\n公式: 40*empty + 8*mono - 15*rough + 20*merge + 10*corner_e + 2*max_e",
+    "parsed_valid": [
+      "40*empty + 8*mono - 20*rough + 25*merge + 10*corner_e + 2*max_e",
+      "40*empty + 8*mono - 10*rough - 2*mono + 10*merge + 2*max_e",
+      "40*empty + 8*mono - 20*rough + 20*merge + 10*corner_e - 2*max_e",
+      "40*empty + 8*mono - 25*rough + 20*merge + 10*corner_e + 2*max_e",
+      "40*empty + 8*mono - 15*rough + 25*merge + 10*corner_e + 2*max_e",
+      "40*empty + 8*mono - 20*rough + 10*merge + 10*corner_e + 2*max_e",
+      "40*empty + 8*mono - 25*rough + 20*merge + 10*corner_e - 2*max_e",
+      "40*empty + 8*mono - 15*rough + 20*merge + 10*corner_e + 2*max_e"
+    ],
+    "novel_count": 6
+  },
+  {
+    "gen": 6,
+    "raw": "40*empty + 12*mono - 15*rough + 25*merge + 15*corner_e + 2*max_e  \n40*empty + 10*mono - 25*rough + 25*merge + 15*corner_e + 2*max_e  \n40*empty + 12*mono - 15*rough + 30*merge + 15*corner_e + 2*max_e  \n40*empty + 10*mono - 25*rough + 30*merge + 15*corner_e + 2*max_e  \n40*empty + 12*mono - 20*rough + 25*merge + 15*corner_e - 2*max_e  \n40*empty + 12*mono - 20*rough + 25*merge + 10*corner_e + 2*max_e  \n40*empty + 8*mono - 20*rough + 25*merge + 15*corner_e - 2*max_e  \n40*empty + 10*mono - 20*rough + 25*merge + 15*corner_e + 2*max_e  \n40*empty + 10*mono - 25*rough + 25*merge + 15*corner_e + 2*max_e  \n40*empty + 8*mono - 15*rough + 30*merge + 15*corner_e + 2*max_e  \n40*empty + 8*mono - 15*rough + 25*merge + 15*corner_e + 2*max_e  \n40*empty + 8*mono - 15*rough + 30*merge + 15*corner_e + 2*max_e",
+    "parsed_valid": [
+      "40*empty + 12*mono - 15*rough + 25*merge + 15*corner_e + 2*max_e",
+      "40*empty + 10*mono - 25*rough + 25*merge + 15*corner_e + 2*max_e",
+      "40*empty + 12*mono - 15*rough + 30*merge + 15*corner_e + 2*max_e",
+      "40*empty + 10*mono - 25*rough + 30*merge + 15*corner_e + 2*max_e",
+      "40*empty + 12*mono - 20*rough + 25*merge + 15*corner_e - 2*max_e",
+      "40*empty + 12*mono - 20*rough + 25*merge + 10*corner_e + 2*max_e",
+      "40*empty + 8*mono - 20*rough + 25*merge + 15*corner_e - 2*max_e",
+      "40*empty + 10*mono - 20*rough + 25*merge + 15*corner_e + 2*max_e",
+      "40*empty + 8*mono - 15*rough + 30*merge + 15*corner_e + 2*max_e",
+      "40*empty + 8*mono - 15*rough + 25*merge + 15*corner_e + 2*max_e"
+    ],
+    "novel_count": 10
+  },
+  {
+    "gen": 7,
+    "raw": "40*empty - 12*mono - 20*rough + 25*merge + 15*corner_e - 2*max_e\n40*empty + 12*mono - 20*rough + 25*merge + 15*corner_e - 2*max_e\n40*empty + 8*mono - 15*rough + 20*merge + 10*corner_e + 2*max_e\n40*empty + 8*mono - 25*rough + 20*merge + 10*corner_e + 2*max_e\n40*empty + 8*mono - 15*rough + 30*merge + 10*corner_e + 2*max_e\n40*empty + 12*mono - 25*rough + 20*merge + 10*corner_e + 2*max_e\n40*empty + 12*mono - 15*rough + 30*merge + 10*corner_e + 2*max_e\n40*empty + 8*mono - 10*rough + 20*merge + 10*corner_e + 2*max_e\n40*empty + 12*mono - 15*rough + 35*merge + 10*corner_e + 2*max_e\n40*empty + 10*mono - 15*rough + 20*merge + 10*corner_e + 2*max_e\n40*empty + 8*mono - 20*rough + 30*merge + 10*corner_e + 2*max_e",
+    "parsed_valid": [
+      "40*empty - 12*mono - 20*rough + 25*merge + 15*corner_e - 2*max_e",
+      "40*empty + 12*mono - 20*rough + 25*merge + 15*corner_e - 2*max_e",
+      "40*empty + 8*mono - 15*rough + 20*merge + 10*corner_e + 2*max_e",
+      "40*empty + 8*mono - 25*rough + 20*merge + 10*corner_e + 2*max_e",
+      "40*empty + 8*mono - 15*rough + 30*merge + 10*corner_e + 2*max_e",
+      "40*empty + 12*mono - 25*rough + 20*merge + 10*corner_e + 2*max_e",
+      "40*empty + 12*mono - 15*rough + 30*merge + 10*corner_e + 2*max_e",
+      "40*empty + 8*mono - 10*rough + 20*merge + 10*corner_e + 2*max_e",
+      "40*empty + 12*mono - 15*rough + 35*merge + 10*corner_e + 2*max_e",
+      "40*empty + 10*mono - 15*rough + 20*merge + 10*corner_e + 2*max_e",
+      "40*empty + 8*mono - 20*rough + 30*merge + 10*corner_e + 2*max_e"
+    ],
+    "novel_count": 8
+  },
+  {
+    "gen": 8,
+    "raw": "1. 40*empty - 12*mono + 20*rough + 25*merge + 15*corner_e - 2*max_e\n2. 40*empty + 12*mono - 15*rough + 30*merge + 10*corner_e + 2*max_e\n3. 40*empty + 8*mono - 15*rough + 20*merge + 10*corner_e + 2*max_e\n4. 40*empty - 12*mono - 20*rough + 30*merge + 15*corner_e - 2*max_e\n5. 40*empty - 8*mono - 15*rough + 20*merge + 15*corner_e + 2*max_e\n6. 40*empty - 12*mono - 20*rough + 25*merge + 2*max_e\n7. 40*empty - 12*mono - 20*rough + 25*merge + 10*max_e\n8. 40*empty - 12*mono - 20*rough + 25*merge - 2*max_e\n9. 40*empty - 12*mono - 15*rough + 20*merge + 15*corner_e + 2*max_e\n10. 40*empty - 8*mono - 15*rough + 20*merge + 15*corner_e + 2*max_e\n11. 40*empty - 12*mono - 20*rough + 25*merge - 2*max_e\n12. 40*empty - 8*mono - 15*rough + 20*merge + 10*corner_e + 2*max_e",
+    "parsed_valid": [
+      "40*empty - 12*mono + 20*rough + 25*merge + 15*corner_e - 2*max_e",
+      "40*empty + 12*mono - 15*rough + 30*merge + 10*corner_e + 2*max_e",
+      "40*empty + 8*mono - 15*rough + 20*merge + 10*corner_e + 2*max_e",
+      "40*empty - 12*mono - 20*rough + 30*merge + 15*corner_e - 2*max_e",
+      "40*empty - 8*mono - 15*rough + 20*merge + 15*corner_e + 2*max_e",
+      "40*empty - 12*mono - 20*rough + 25*merge + 2*max_e",
+      "40*empty - 12*mono - 20*rough + 25*merge + 10*max_e",
+      "40*empty - 12*mono - 20*rough + 25*merge - 2*max_e",
+      "40*empty - 12*mono - 15*rough + 20*merge + 15*corner_e + 2*max_e",
+      "40*empty - 8*mono - 15*rough + 20*merge + 10*corner_e + 2*max_e"
+    ],
+    "novel_count": 9
+  },
+  {
+    "gen": 9,
+    "raw": "40*empty - 12*mono - 20*rough + 35*merge + 15*corner_e - 3*max_e  \n40*empty - 10*mono - 20*rough + 30*merge + 15*corner_e - 3*max_e  \n40*empty - 8*mono - 20*rough + 25*merge + 15*corner_e - 4*max_e  \n40*empty - 14*mono - 20*rough + 25*merge + 15*corner_e - 4*max_e  \n40*empty - 12*mono - 20*rough + 20*merge + 15*corner_e - 3*max_e  \n40*empty - 10*mono - 15*rough + 30*merge + 10*corner_e - 2*max_e  \n40*empty - 8*mono - 15*rough + 25*merge + 10*corner_e - 2*max_e  \n40*empty - 16*mono - 20*rough + 25*merge + 10*corner_e - 3*max_e  \n40*empty - 14*mono - 15*rough + 25*merge + 10*corner_e - 3*max_e  \n40*empty - 12*mono - 20*rough + 25*merge + 10*corner_e - 2*max_e  \n40*empty - 10*mono - 15*rough + 30*merge + 10*corner_e - 4*max_e  \n40*empty - 8*mono - 15*rough + 20*merge + 10*corner_e - 4*max_e  \n40*empty - 16*mono - 20*rough + 20*merge + 10*corner_e - 3*max_e  \n40*empty - 14*mono - 15*rough + 20*merge + 10*corner_e - 4*max_e  \n40*empty - 12*mono - 15*rough + 25*merge + 10*corner_e - 3*max_e  \n40*empty - 10*mono - 15*rough + 25*merge + 10*corner_e - 3*max_e  \n40*empty - 8*mono - 15*rough + 20*merge + 10*corner_e - 4*max_e  \n40*empty - 12*mono - 15*rough + 25*merge + 10*corner_e - 3*max_e  \n40*empty - 10*mono - 15*rough + 25*merge + 10*corner_e - 3*max_e  \n40*empty - 8*mono - 15*rough + 20*",
+    "parsed_valid": [
+      "40*empty - 12*mono - 20*rough + 35*merge + 15*corner_e - 3*max_e",
+      "40*empty - 10*mono - 20*rough + 30*merge + 15*corner_e - 3*max_e",
+      "40*empty - 8*mono - 20*rough + 25*merge + 15*corner_e - 4*max_e",
+      "40*empty - 14*mono - 20*rough + 25*merge + 15*corner_e - 4*max_e",
+      "40*empty - 12*mono - 20*rough + 20*merge + 15*corner_e - 3*max_e",
+      "40*empty - 10*mono - 15*rough + 30*merge + 10*corner_e - 2*max_e",
+      "40*empty - 8*mono - 15*rough + 25*merge + 10*corner_e - 2*max_e",
+      "40*empty - 16*mono - 20*rough + 25*merge + 10*corner_e - 3*max_e",
+      "40*empty - 14*mono - 15*rough + 25*merge + 10*corner_e - 3*max_e",
+      "40*empty - 12*mono - 20*rough + 25*merge + 10*corner_e - 2*max_e",
+      "40*empty - 10*mono - 15*rough + 30*merge + 10*corner_e - 4*max_e",
+      "40*empty - 8*mono - 15*rough + 20*merge + 10*corner_e - 4*max_e",
+      "40*empty - 16*mono - 20*rough + 20*merge + 10*corner_e - 3*max_e",
+      "40*empty - 14*mono - 15*rough + 20*merge + 10*corner_e - 4*max_e",
+      "40*empty - 12*mono - 15*rough + 25*merge + 10*corner_e - 3*max_e",
+      "40*empty - 10*mono - 15*rough + 25*merge + 10*corner_e - 3*max_e"
+    ],
+    "novel_count": 16
+  }
+]

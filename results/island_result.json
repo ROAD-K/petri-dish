@@ -1,0 +1,222 @@
+{
+  "wall_seconds": 389.9,
+  "archive_size": 37,
+  "best_train_r2": 1.0,
+  "finalists": [
+    {
+      "r2": 1.0,
+      "code": "def priority(item, bins, capacity):\n    return [-1.0 * b for b in bins]\n",
+      "origin": "seed_bf",
+      "gen": 0
+    },
+    {
+      "r2": 1.0,
+      "code": "def priority(item, bins, capacity):\n    return [-b for b in bins] + [0] * (len(bins) - len(bins[::-1]))\n",
+      "origin": "init_BF岛",
+      "gen": 0
+    },
+    {
+      "r2": 1.0,
+      "code": "def priority(item, bins, capacity):\n    scores = []\n    for b in bins:\n        if b < item:\n            scores.append(0)\n        else:\n            scores.append(item - b)\n    if len(scores) == 1 and scores[0] > 0:\n        scores.append(-0.5)\n    return scores\n",
+      "origin": "llm_BF岛_g1",
+      "gen": 2
+    }
+  ],
+  "challengers": [
+    {
+      "r2": 1.0003186743148502,
+      "code": "def priority(item, bins, capacity):\n    out = []\n    for i in range(len(bins)):\n        b = bins[i]\n        if i == len(bins) - 1:\n            out.append(0)\n        elif b == item:\n            out.append(100)\n        else:\n            out.append(10 - (b - item) * 0.2)\n    return out\n",
+      "origin": "seed_piecewise",
+      "gen": 0
+    },
+    {
+      "r2": 1.0022307202039515,
+      "code": "def priority(item, bins, capacity):\n    scores = [0] * len(bins)\n    for i, size in enumerate(bins):\n        if size < item:\n            scores[i] = 1\n        elif size > item:\n            scores[i] = -1\n        else:\n            scores[i] = 0\n    return scores\n",
+      "origin": "llm_FF岛_g14",
+      "gen": 15
+    }
+  ],
+  "blind_test": {
+    "A_Weibull_3_45_N2000_in_dist": {
+      "bf_bins": 50350,
+      "rows": {
+        "BestFit": {
+          "ratio": 1.0,
+          "saved": 0
+        },
+        "Paper_abWF_1_21": {
+          "ratio": 0.97019,
+          "saved": 1501
+        },
+        "HallRank1_seed_bf": {
+          "ratio": 1.0,
+          "saved": 0
+        },
+        "HallRank2_init_BF岛": {
+          "ratio": 1.0,
+          "saved": 0
+        },
+        "HallRank3_llm_BF岛_g1": {
+          "ratio": 1.0,
+          "saved": 0
+        },
+        "NonTrivialChallenger1_seed_piecewise_r1.0003": {
+          "ratio": 0.99998,
+          "saved": 1
+        },
+        "NonTrivialChallenger2_llm_FF岛_g14_r1.0022": {
+          "ratio": 1.00201,
+          "saved": -101
+        }
+      }
+    },
+    "B_Weibull_3_45_N5000_paper_scale": {
+      "bf_bins": 41839,
+      "rows": {
+        "BestFit": {
+          "ratio": 1.0,
+          "saved": 0
+        },
+        "Paper_abWF_1_21": {
+          "ratio": 0.9674,
+          "saved": 1364
+        },
+        "HallRank1_seed_bf": {
+          "ratio": 1.0,
+          "saved": 0
+        },
+        "HallRank2_init_BF岛": {
+          "ratio": 1.0,
+          "saved": 0
+        },
+        "HallRank3_llm_BF岛_g1": {
+          "ratio": 1.0,
+          "saved": 0
+        },
+        "NonTrivialChallenger1_seed_piecewise_r1.0003": {
+          "ratio": 1.0,
+          "saved": 0
+        },
+        "NonTrivialChallenger2_llm_FF岛_g14_r1.0022": {
+          "ratio": 1.00189,
+          "saved": -79
+        }
+      }
+    },
+    "C_OOD_Weibull_3_30_different_scale": {
+      "bf_bins": 33006,
+      "rows": {
+        "BestFit": {
+          "ratio": 1.0,
+          "saved": 0
+        },
+        "Paper_abWF_1_21": {
+          "ratio": 0.98479,
+          "saved": 502
+        },
+        "HallRank1_seed_bf": {
+          "ratio": 1.0,
+          "saved": 0
+        },
+        "HallRank2_init_BF岛": {
+          "ratio": 1.0,
+          "saved": 0
+        },
+        "HallRank3_llm_BF岛_g1": {
+          "ratio": 1.0,
+          "saved": 0
+        },
+        "NonTrivialChallenger1_seed_piecewise_r1.0003": {
+          "ratio": 1.002,
+          "saved": -66
+        },
+        "NonTrivialChallenger2_llm_FF岛_g14_r1.0022": {
+          "ratio": 1.00024,
+          "saved": -8
+        }
+      }
+    }
+  },
+  "history": [
+    {
+      "gen": 0,
+      "best_train_r2": 1.0,
+      "archive_size": 4
+    },
+    {
+      "gen": 1,
+      "best_train_r2": 1.0,
+      "archive_size": 5
+    },
+    {
+      "gen": 2,
+      "best_train_r2": 1.0,
+      "archive_size": 9
+    },
+    {
+      "gen": 3,
+      "best_train_r2": 1.0,
+      "archive_size": 13
+    },
+    {
+      "gen": 4,
+      "best_train_r2": 1.0,
+      "archive_size": 16
+    },
+    {
+      "gen": 5,
+      "best_train_r2": 1.0,
+      "archive_size": 19
+    },
+    {
+      "gen": 6,
+      "best_train_r2": 1.0,
+      "archive_size": 26
+    },
+    {
+      "gen": 7,
+      "best_train_r2": 1.0,
+      "archive_size": 26
+    },
+    {
+      "gen": 8,
+      "best_train_r2": 1.0,
+      "archive_size": 28
+    },
+    {
+      "gen": 9,
+      "best_train_r2": 1.0,
+      "archive_size": 29
+    },
+    {
+      "gen": 10,
+      "best_train_r2": 1.0,
+      "archive_size": 29
+    },
+    {
+      "gen": 11,
+      "best_train_r2": 1.0,
+      "archive_size": 31
+    },
+    {
+      "gen": 12,
+      "best_train_r2": 1.0,
+      "archive_size": 32
+    },
+    {
+      "gen": 13,
+      "best_train_r2": 1.0,
+      "archive_size": 34
+    },
+    {
+      "gen": 14,
+      "best_train_r2": 1.0,
+      "archive_size": 35
+    },
+    {
+      "gen": 15,
+      "best_train_r2": 1.0,
+      "archive_size": 37
+    }
+  ]
+}
